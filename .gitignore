@@ -1,0 +1,14 @@
+# Ignore build artifacts if they happen to be in-source
+bin/
+obj/
+*.o
+*.a
+*.so
+
+# Ignore local VS Code settings
+.vscode/
+
+# Ignore ROS2/Ament generated files
+install/
+build/
+log/

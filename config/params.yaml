@@ -1,0 +1,33 @@
+motor_driver:
+  ros__parameters:
+    # --- Serial Params (Required by C++) ---
+    baud_rate: 115200
+    uart_delay_ms: 10
+
+    # --- Hardware Physical Truth ---
+    left_motor_port: "/dev/solo_left"
+    left_motor_id: 0
+    right_motor_port: "/dev/solo_right"
+    right_motor_id: 1
+
+    # --- Your Exact Original Kinematics & Settings ---
+    wheel_base: 0.1711
+    wheel_radius: 0.07
+    max_rpm: 100
+    min_rpm: 0
+    trim_forward: 1.0
+    trim_reverse: 1.0
+    left_motor_inverted: false
+    right_motor_inverted: true
+    ticks_per_rev: 90.0
+    odom_frame: "odom"
+    odom_topic: "/odom"
+    base_frame: "base_link"
+    odom_frequency: 2.0     
+    control_frequency: 2.0  
+    cmd_vel_timeout: 0.1
+    cmd_vel_topic: "/cmd_vel_nav" 
+    publish_tf: false
+    drive_mode: "speed"
+    torque_kp: 0.05
+    max_torque: 2.0
