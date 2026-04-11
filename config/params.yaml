@@ -17,8 +17,8 @@ motor_driver:
     min_rpm: 0
     trim_forward: 1.0
     trim_reverse: 1.0
-    left_motor_inverted: false
-    right_motor_inverted: true
+    left_motor_inverted: true
+    right_motor_inverted: false
     ticks_per_rev: 90.0
     odom_frame: "odom"
     odom_topic: "/odom"
@@ -31,3 +31,5 @@ motor_driver:
     drive_mode: "speed"
     torque_kp: 0.05
     max_torque: 2.0
+    
+    verbose_logging: true
